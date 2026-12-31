@@ -4742,5 +4742,19 @@ tickHome();
 setInterval(tickHome,200);
 })();
 </script>
+<!-- Cloudflare Web Analytics (private counts, one site per hostname) -->
+<script>
+(function(){
+ var tokens={"wish12.ct.ws":"d879fe009a034cd9abda3821ec654f82","wish12.wish12happiness.workers.dev":"bfd5b8d1fcbe4367b6e9aca4aed751a5"};
+ var token=tokens[location.hostname];
+ if(!token)return;
+ var s=document.createElement("script");
+ s.type="module";
+ s.src="https://static.cloudflareinsights.com/beacon.min.js";
+ s.setAttribute("data-cf-beacon",JSON.stringify({token:token}));
+ document.body.appendChild(s);
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
 </body>
 </html>
